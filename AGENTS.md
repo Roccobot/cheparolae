@@ -1,12 +1,9 @@
 # AGENTS.md: le regole di `Roccobot/cheparolae`
 
 > **Cos'è questo file.** Quello che ogni agente legge all'avvio in questo repo: Codex lo legge
-> da sé, Claude Code lo importa da `CLAUDE.md`. Contiene due blocchi: il
-> **nucleo universale**, copiato da `rules/Core.md` di `Roccobot/tools` e da modificare solo là,
-> e il **nucleo del repo**, cioè le sue regole in una riga col rimando a `Rules.md`, che ne dà il
-> testo completo e il perché.
-> ⚠️ **`Rules.md` non si carica da sé, su nessuna piattaforma** (dal 2026-10-10): si legge per
-> intero prima di lavorare su una cosa di cui parla, e le righe qui sotto dicono in quale sezione.
+> da sé, Claude Code lo importa da `CLAUDE.md`. Il blocco fra `core:begin` e `core:end` è il
+> nucleo universale, copiato da `rules/Core.md` di `Roccobot/tools`; sotto c'è la parte di questo
+> repo.
 
 <!-- core:begin (generated from rules/Core.md: edit there, never here) -->
 
@@ -103,22 +100,12 @@ Un file più specifico vince **dove parla**, e il suo silenzio non è una deroga
 
 ## 🧭 Il nucleo di `cheparolae`
 
-- **Che cos'è**: la pagina statica 'Ma che parola è', un solo `index.html` con un elenco di parole
-  in colonna, senza build; servita da GitHub Pages dal 2026-09-26, quando è uscita dalla cartella
-  `Parole/` dell'hub con la sua cronologia (`Rules.md` § '🧭 Che cos'è').
-- **Le regole trasversali vivono nell'hub** `Roccobot/roccobot.github.io` (`AGENTS.md` e
-  `Rules.md`), e valgono anche qui.
-- **Ramo principale `main`**, l'unico (`Rules.md` § '🌿 Ramo e versione').
-- **La pagina resta senza numero di versione, per scelta dell'utente**: è una deroga dichiarata
-  a SlimVer, e una pubblicazione si verifica con un `curl` su `index.html` con
-  `Cache-Control: no-cache` (`Rules.md` § '🌿 Ramo e versione').
-- **Favicon e icone sono la 🤌🏻 di Google Noto Emoji**: la favicon SVG vive dentro `index.html`,
-  le PNG e l'ICO sono lo stesso disegno ridotto, senza palette (`Rules.md` § '🗂️ I file del repo').
-- **`manifest.json` e `browserconfig.xml` usano percorsi relativi**: il sito vive sotto
-  `/cheparolae/`, e un percorso che comincia con `/` punta alla radice del dominio.
-- **Stato W3C**: 0 errori e 0 warning dal 2026-07-14 (`Rules.md` § '🧭 Che cos'è').
-- **Il tema segue il sistema a ogni caricamento, e il tasto nascosto `T` lo inverte senza salvare
-  niente**; la testata si inverte col CSS, e il file non si tocca (`Rules.md` § '🌗 Il tema
+- **Che cos'è**: 'Ma che parola è', la pagina statica `index.html` senza build; repo
+  `Roccobot/cheparolae`, ramo `main`, pubblicata su <https://roccobot.github.io/cheparolae/>.
+- Prima di lavorare: `memory_context` con `project` = `cheparolae`, poi la nota
+  `regole-di-progetto/cheparolae/rules.md` di One AI Memory; `Rules.md` di questo repo ne elenca i
+  titoli.
+- **Nessun numero di versione, per scelta del titolare** (`Rules.md` § '🌿 Ramo e versione').
+- **`titolo.gif` non si modifica**: nel tema scuro lo inverte il CSS (`Rules.md` § '🌗 Il tema
   scuro, e il tasto nascosto `T`').
-- Il repo **non registra regole proprie non derogabili, trappole né casi pesanti**: valgono quelli
-  del nucleo universale e dell'hub.
+- **Sonda**: un `curl` su `index.html` con `Cache-Control: no-cache`, cercando la modifica.
